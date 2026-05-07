@@ -1,0 +1,9 @@
+{
+  "name": "Hasiru-Usiru Mapper",
+  "description": "A community-driven urban green auditor to map existing trees, identify empty pits, and calculate oxygen scores to fight urban heat islands.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

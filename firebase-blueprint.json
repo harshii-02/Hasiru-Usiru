@@ -1,0 +1,51 @@
+{
+  "entities": {
+    "Tree": {
+      "title": "Tree",
+      "description": "Represents a tree or an empty pit on the map.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "location": {
+          "type": "object",
+          "properties": {
+            "lat": { "type": "number" },
+            "lng": { "type": "number" }
+          },
+          "required": ["lat", "lng"]
+        },
+        "speciesId": { "type": "string", "description": "ID from species list, 'empty' for pits." },
+        "type": { "type": "string", "enum": ["tree", "pit"] },
+        "health": { "type": "string", "enum": ["healthy", "decaying", "dead", "empty"] },
+        "girth": { "type": "number", "description": "Girth in cm." },
+        "imageUrl": { "type": "string" },
+        "creatorId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "note": { "type": "string" }
+      },
+      "required": ["location", "type", "creatorId", "createdAt"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User profile information.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "photoURL": { "type": "string" }
+      },
+      "required": ["id", "email"]
+    }
+  },
+  "firestore": {
+    "/trees/{treeId}": {
+      "schema": "Tree",
+      "description": "Collection of all trees and empty pits."
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles."
+    }
+  }
+}
