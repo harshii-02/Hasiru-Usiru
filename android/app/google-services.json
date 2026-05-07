@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533760149480",
+    "project_id": "hasiruusiru-bc964",
+    "storage_bucket": "hasiruusiru-bc964.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533760149480:android:60ff652e947d1138f1065d",
+        "android_client_info": {
+          "package_name": "com.forestaudit.hasiruusiru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATqEN5vY6MC72KXBaQORRoODSHKtAXaRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
